@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HPM SOLUCIONES S.R.L.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #fff;
+            background-color: #1b1b1b;
+            font-size: 20px;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1, h2 {
+            font-weight: bold;
+        }
+
+        h1 {
+            font-family: "Times New Roman", serif;
+            font-size: 60px;
+        }
+
+        h2 {
+            color: #ffd700;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* --- Главный экран --- */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1626178793926-22b28830aa30?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.6);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* --- Про нас --- */
+        .about {
+            background-color: #222;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .about img {
+            width: 40%;
+            border-radius: 10px;
+        }
+
+        /* --- Сервисы --- */
+        .services {
+            background-color: #2a2a2a;
+        }
+
+        .service {
+            margin-bottom: 40px;
+        }
+
+        /* --- Преимущества --- */
+        .advantages {
+            background-color: #1f1f1f;
+        }
+
+        .advantage {
+            margin-bottom: 30px;
+        }
+
+        /* --- Процесс --- */
+        .process {
+            background-color: #292929;
+        }
+
+        .step {
+            margin-bottom: 30px;
+        }
+
+        /* --- Контактная форма --- */
+        .contact-form {
+            background-color: #242424;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 600px;
+        }
+
+        input, textarea {
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #ffd700;
+            color: #000;
+            padding: 15px;
+            font-size: 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* --- Контакты --- */
+        .contacts {
+            background: url('https://images.unsplash.com/photo-1626178793926-22b28830aa30?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170') no-repeat center center/cover;
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 10%;
+        }
+
+        .contacts::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 1;
+        }
+
+        .contacts-content {
+            position: relative;
+            z-index: 2;
+            max-width: 50%;
+        }
+
+        .contacts img {
+            width: 40%;
+            border-radius: 10px;
+            position: relative;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1><b>HPM SOLUCIONES S.R.L.</b></h1>
+            <p style="font-size: 24px;">Impulsamos negocios y proyectos inmobiliarios con soluciones estratégicas, sostenibles y personalizadas. 
+            Nos especializamos en servicios de soporte empresarial y consultoría inmobiliaria para maximizar el valor y la eficiencia de cada inversión.</p>
+        </div>
+    </section>
+
+    <!-- Про нас -->
+    <section class="about">
+        <div>
+            <h2>Quiénes Somos</h2>
+            <p>En <b>HPM SOLUCIONES S.R.L.</b> trabajamos como socios estratégicos de empresas, emprendedores e inversores que buscan optimizar su crecimiento y estructura operativa. 
+            Combinamos conocimiento del mercado inmobiliario con herramientas de gestión empresarial moderna. 
+            Nuestra experiencia nos permite conectar oportunidades, mejorar procesos y fortalecer decisiones financieras y patrimoniales.</p>
+            <p>Cada proyecto que asumimos está guiado por la transparencia, la eficiencia y un compromiso real con el éxito de nuestros clientes.</p>
+        </div>
+        <img src="https://plus.unsplash.com/premium_photo-1661494186362-98c90fd13886?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjZ8fEJ1c2luZXNzJTIwU3VwcG9ydCUyMFNlcnZpY2VzJTJDJTIwUmVhbCUyMEVzdGF0ZSUyMENvbnN1bHRpbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="Oficina moderna">
+    </section>
+
+    <!-- Сервисы -->
+    <section class="services">
+        <h2>Lo Que Hacemos</h2>
+
+        <div class="service">
+            <h3>Servicios de Soporte Empresarial</h3>
+            <p>Ofrecemos soluciones administrativas, contables y estratégicas que permiten a las empresas concentrarse en su núcleo de negocio. 
+            Nuestro enfoque está orientado a la eficiencia, la automatización y la gestión inteligente de recursos.</p>
+        </div>
+
+        <div class="service">
+            <h3>Consultoría Inmobiliaria</h3>
+            <p>Brindamos asesoramiento integral en compra, venta y desarrollo de propiedades comerciales y residenciales. 
+            Analizamos el mercado y acompañamos cada paso para garantizar decisiones seguras y rentables.</p>
+        </div>
+
+        <div class="service">
+            <h3>Gestión de Proyectos</h3>
+            <p>Planificamos, coordinamos y supervisamos proyectos empresariales e inmobiliarios desde su concepción hasta la entrega. 
+            Nos aseguramos de cumplir con tiempos, costos y estándares de calidad.</p>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <h2>Por Qué Elegirnos</h2>
+
+        <div class="advantage">
+            <h3>Experiencia y Confianza</h3>
+            <p>Más de una década de trabajo continuo respaldan nuestra trayectoria, combinando conocimiento técnico con visión estratégica.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>Enfoque Personalizado</h3>
+            <p>Cada cliente recibe un plan diseñado a medida según sus objetivos, recursos y expectativas de crecimiento.</p>
+        </div>
+
+        <div class="advantage">
+            <h3>Transparencia y Compromiso</h3>
+            <p>Actuamos con honestidad, claridad y acompañamiento constante, asegurando resultados medibles y sostenibles.</p>
+        </div>
+    </section>
+
+    <!-- Наш процесс -->
+    <section class="process">
+        <h2>Nuestro Proceso</h2>
+
+        <div class="step">
+            <h3>1. Análisis y Diagnóstico</h3>
+            <p>Evaluamos la situación actual del cliente, identificando oportunidades de mejora y potencial de crecimiento.</p>
+        </div>
+
+        <div class="step">
+            <h3>2. Estrategia y Planificación</h3>
+            <p>Diseñamos un plan claro con metas alcanzables, cronogramas definidos y estrategias de acción específicas.</p>
+        </div>
+
+        <div class="step">
+            <h3>3. Implementación y Seguimiento</h3>
+            <p>Acompañamos el proceso desde la ejecución hasta el monitoreo de resultados, optimizando cada etapa del proyecto.</p>
+        </div>
+    </section>
+
+    <!-- Контактная форма -->
+    <section class="contact-form">
+        <h2>Hablemos de Tu Proyecto</h2>
+        <p>Completa el formulario y nuestro equipo se pondrá en contacto contigo para ofrecerte una solución adaptada a tus necesidades.</p>
+
+        <form>
+            <input type="text" placeholder="Nombre completo" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <textarea rows="5" placeholder="Cuéntanos sobre tu proyecto"></textarea>
+            <button type="submit">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts">
+        <div class="contacts-content">
+            <h2>Conectemos</h2>
+            <p>¿Listo para dar el siguiente paso? Escríbenos y conversemos sobre cómo potenciar tus proyectos y tu negocio.</p>
+            <p>Correo: <b>team@hpmsoluciones.services</b></p>
+            <p>Dirección: <b>Murguiondo 3420 Piso 1, Ciudad de Buenos Aires 1439</b></p>
+        </div>
+        <img src="https://plus.unsplash.com/premium_photo-1661324533589-a050234ebf3f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTI0fHxCdXNpbmVzcyUyMFN1cHBvcnQlMjBTZXJ2aWNlcyUyQyUyMFJlYWwlMjBFc3RhdGUlMjBDb25zdWx0aW5nfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600" alt="Equipo trabajando">
+    </section>
+
+</body>
+</html>
